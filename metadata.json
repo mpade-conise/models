@@ -1,0 +1,6 @@
+{
+  "name": "Koni",
+  "description": "A modular futuristic AI virtual assistant with voice recognition, speech synthesis, offline device controls, and pluggable AI providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
